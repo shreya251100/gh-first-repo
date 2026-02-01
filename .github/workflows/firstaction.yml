@@ -1,4 +1,4 @@
-name: firt github action written by me
+name: Shreya Sen actions
 on: workflow_dispatch
 jobs:
   first-job:
